@@ -1,3 +1,3 @@
 print("hello")
-print"hey ho")
+print("hey ho")
 
